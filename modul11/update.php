@@ -1,20 +1,28 @@
 <?php
 
-include_once('connection.php');
+include_once ('connection.php');
 
 if(isset($_POST['update'])){
     $id=$_POST['id'];
     $username=$_POST['username'];
     $password=$_POST['password'];
 
-    $sql="udate user set username=:username,password=:password where id=:id";
+    $sql="update users set username=:username,password=:password where id=:id";
 
     $sqlQuery=$conn->prepare($sql);
+    $sqlQuery->bindParam(':id',$id);
     $sqlQuery->bindParam(':username',$username);
     $sqlQuery->bindParam(':password',$password);
     $sqlQuery->execute();
-    echo "data save syccessfully";
+    echo "data save successfully";
+//geti i merr te dhenat
+//set i drysho
+
+
 }
+
+header('location:dashboard.php');
+exit;
 
 
 ?>

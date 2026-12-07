@@ -47,6 +47,8 @@ $users=$getusers->fetchAll();
         echo "<td>" . $user['id'] . "</td>";
         echo "<td>" . $user['username'] . "</td>";
         echo "<td>" . $user['password'] . "</td>";
+        echo "<td><a href='edit.php?id=" .$user['id']. "'>Edit</a> ";
+        echo "<td><a href='delete.php?id=" .$user['id']. "'onclick='return confirm(\"delete this user?\")'>Delete</a></td>";
         echo "</tr>";
     }
 
