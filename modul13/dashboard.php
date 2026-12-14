@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Document</title>
 
     <style>
@@ -48,8 +48,8 @@ $users=$getusers->fetchAll();
         echo "<td>" . $user['id'] . "</td>";
         echo "<td>" . $user['username'] . "</td>";
         echo "<td>" . $user['password'] . "</td>";
-        echo "<td><a href='edit.php?id=" . $user['id'] . "'>Edit</a>";
-        echo "<td><a href='delete.php?id=" . $user['id'] ."'onclick='return confirm(\"delete this user?\")'>Delete</a><td>";
+        echo "<td><a href='edit.php?id=" .$user['id']. "'>Edit</a> ";
+        echo "<td><a href='delete.php?id=" .$user['id']. "'onclick='return confirm(\"delete this user?\")'>Delete</a></td>";
         echo "</tr>";
     }
 
@@ -58,10 +58,10 @@ $users=$getusers->fetchAll();
 </table>
 
 <br>
-<a href="indeks.php"> add users</a>
+<a href="index.php"> add users</a>
 
-<!-- \ na lejon me lidh me javascript qe me marr dmth si js-->
-<!--?id rregull i shkrum qe e merr id po se din ku e merr-->
+
+
 
 </body>
 </html>
